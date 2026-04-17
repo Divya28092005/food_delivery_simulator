@@ -38,7 +38,7 @@ Open the project folder in your system
 Open `index.html` in any browser
 
 ##  Demo
-- Live Demo: (Add your link if hosted)  
+- Live Demo:(https://github.com/Divya28092005/food_delivery_simulator.git)
 - APK: (Add if available)  
 - Video Demo: (Add Google Drive / YouTube link)
 
